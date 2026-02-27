@@ -1,1 +1,6 @@
-# java_exam_lab_mwaah
+import java.io.*;
+public class PrintName {
+    public static void main(String[] args) {
+        System.out.println("Soham Das");
+    }
+}
